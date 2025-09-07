@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-google-genai
+langgraph
+python-dotenv
+pydantic
+selenium
+webdriver-manager
